@@ -86,4 +86,8 @@ const WhyYirgalemSection = () => {
   );
 };
 
+<<<<<<< HEAD
 export default WhyYirgalemSection;
+=======
+export default WhyYirgalemSection;
+>>>>>>> 4da3806 (Save local changes before pull)

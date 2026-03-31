@@ -16,7 +16,7 @@ import EventsSection from "@/components/EventsSection";
 import SocialFeedsSection from "@/components/SocialFeedsSection";
 import ContactSection from "@/components/ContactSection";
 import SIPDCFooter from "@/components/SIPDCFooter";
-
+import InvestForm from "@/components/InvestForm";
 const Index = () => {
   return (
     <div className="min-h-screen">
