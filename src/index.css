@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Forest green & gold palette */
+    --background: 150 10% 97%;
+    --foreground: 160 30% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 30% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 30% 8%;
+
+    --primary: 152 45% 18%;
+    --primary-foreground: 45 80% 92%;
+
+    --secondary: 45 65% 52%;
+    --secondary-foreground: 160 30% 8%;
+
+    --muted: 150 12% 92%;
+    --muted-foreground: 160 10% 42%;
+
+    --accent: 45 65% 52%;
+    --accent-foreground: 160 30% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 150 15% 88%;
+    --input: 150 15% 88%;
+    --ring: 152 45% 18%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gold: 45 80% 55%;
+    --gold-light: 45 75% 70%;
+    --gold-dark: 42 85% 40%;
+    --forest: 152 45% 18%;
+    --forest-light: 150 35% 28%;
+    --forest-dark: 155 50% 10%;
+    --emerald: 160 50% 40%;
+    --cream: 45 40% 96%;
+    --warm-gray: 30 8% 55%;
+
+    /* Glass */
+    --glass-bg: 0 0% 100% / 0.08;
+    --glass-border: 0 0% 100% / 0.15;
+    --glass-blur: 16px;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px hsl(152 45% 18% / 0.06);
+    --shadow-md: 0 8px 24px hsl(152 45% 18% / 0.1);
+    --shadow-lg: 0 16px 48px hsl(152 45% 18% / 0.15);
+    --shadow-gold: 0 8px 24px hsl(45 80% 55% / 0.2);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: hsl(var(--glass-bg));
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid hsl(var(--glass-border));
+  }
+  .glass-dark {
+    background: hsl(152 45% 18% / 0.85);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid hsl(0 0% 100% / 0.1);
+  }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--gold)), hsl(var(--gold-light)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-forest-gradient {
+    background: linear-gradient(135deg, hsl(var(--forest-dark)), hsl(var(--forest)), hsl(var(--forest-light)));
+  }
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, hsl(var(--gold-dark)), hsl(var(--gold)), hsl(var(--gold-light)));
+  }
+  .section-padding {
+    @apply py-20 px-4 md:px-8 lg:px-16;
+  }
+  .container-wide {
+    @apply max-w-7xl mx-auto;
+  }
+}
